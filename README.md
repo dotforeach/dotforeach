@@ -4,7 +4,7 @@
 
 **Bitácora de proyectos y experimentos de tecnología.**
 
-[Mi página](https://TU-DOMINIO) · [Mi bitácora](https://github.com/TU_USUARIO/bitacora)
+[Mi página](https://dotforeach.com) · [Mi bitácora](https://github.com/dotforeach/bitacora)
 
 </div>
 
