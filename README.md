@@ -33,7 +33,40 @@ ideas.forEach(probar);
 
 ## Con qué juego
 
-`TypeScript` `Python` `NestJS` `Next.js` `PostgreSQL` `Redis` `Linux` `OpenWrt` `Snort` `ESP32`
+<div align="center">
+
+### 🧠 Lenguajes
+
+<img src="https://skillicons.dev/icons?i=ts,py,c,cpp,bash&theme=dark" alt="TypeScript, Python, C, C++, Bash" />
+
+### ⚙️ Backend y web
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs&theme=dark" alt="Node.js, NestJS, Next.js" />
+
+### 🗄️ Datos
+
+<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="PostgreSQL, Redis" />
+
+### 🛠️ Herramientas
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" alt="Git, GitHub, Docker, VS Code" />
+<br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+
+### 🔐 Redes y seguridad
+
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" />
+<br/>
+<img src="https://img.shields.io/badge/OpenWrt-00B5E2?style=for-the-badge&logo=openwrt&logoColor=white" alt="OpenWrt" />
+<img src="https://img.shields.io/badge/Snort-F0A30A?style=for-the-badge&logo=snort&logoColor=black" alt="Snort" />
+
+### 🔌 Hardware
+
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino" />
+<br/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+
+</div>
 
 ## Proyectos
 
