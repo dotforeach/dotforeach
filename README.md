@@ -4,7 +4,7 @@
 
 **Bitácora de proyectos y experimentos de tecnología.**
 
-[Mi página](https://dotforeach.com) · [Mi bitácora](https://github.com/dotforeach/bitacora)
+[Mi página](https://dotforeach.com) · [Código del sitio](https://github.com/dotforeach/.foreach) · [LinkedIn](https://linkedin.com/in/dotforeach)
 
 </div>
 
@@ -29,7 +29,7 @@ ideas.forEach(probar);
 |:--|:--|
 | **Redes y seguridad en casa** | Segmentación, VPN y detección de intrusos |
 | **Hardware** | Experimentos con ESP32 y sensores |
-| **Software por gusto** | Ideas que nacen de la curiosidad |
+| **Software por gusto** | Ideas que nacen de la curiosidad, como una app de finanzas personales |
 
 ## Con qué juego
 
@@ -41,7 +41,7 @@ ideas.forEach(probar);
 
 ### ⚙️ Backend y web
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,nextjs&theme=dark" alt="Node.js, NestJS, Next.js" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,angular,nextjs&theme=dark" alt="Node.js, NestJS, Angular, Next.js" />
 
 ### 🗄️ Datos
 
@@ -49,7 +49,7 @@ ideas.forEach(probar);
 
 ### 🛠️ Herramientas
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" alt="Git, GitHub, Docker, VS Code" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,azure,cloudflare&theme=dark" alt="Git, GitHub, Docker, VS Code, Azure, Cloudflare" />
 <br/>
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 
@@ -70,11 +70,11 @@ ideas.forEach(probar);
 
 ## Proyectos
 
-| # | Proyecto | Estado |
-|:-:|:--|:--|
-| 001 | Nombre de mi primer proyecto | En construcción |
+| # | Proyecto | Qué es | Estado |
+|:-:|:--|:--|:--|
+| 001 | **Commit**: finanzas personales de 0 a 100 · [probarlo](https://commit.atheneox.com) · [código](https://github.com/dotforeach/commit) | App de finanzas gratis pensada para Panamá, con tus datos cifrados en tu dispositivo: presupuesto, deudas, ahorro y un Plan mágico que te dice qué pagar primero. | 🟢 Activo |
 
-Cada entrada cuenta qué quería resolver, qué hizo la IA y qué hice yo, qué falló, qué aprendí y por qué lo dejé.
+Cada entrada cuenta qué quería resolver, qué hizo la IA y qué hice yo, qué falló, qué aprendí y por qué lo dejé. La historia completa está en [dotforeach.com](https://dotforeach.com/#proyectos).
 
 ## Reglas de la casa
 
